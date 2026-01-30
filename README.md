@@ -144,5 +144,5 @@ Remove image:
 ```bash
 sudo docker rmi static-website:v1
 ```
-
+---
 
